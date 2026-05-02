@@ -1,0 +1,12 @@
+com\management\exception\ResourceNotFoundException.class
+com\management\exception\GlobalExceptionHandler.class
+com\management\repository\DepartmentRepository.class
+com\management\CompanyEmployeeApplication.class
+com\management\repository\EmployeeRepository.class
+com\management\controller\DepartmentController.class
+com\management\controller\EmployeeController.class
+com\management\service\DepartmentService.class
+com\management\entity\Employee.class
+com\management\entity\Department.class
+com\management\controller\UIController.class
+com\management\service\EmployeeService.class
